@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<Package
+  xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+  xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+  xmlns:uap10="http://schemas.microsoft.com/appx/manifest/uap/windows10/10"
+  xmlns:uap3="http://schemas.microsoft.com/appx/manifest/uap/windows10/3"
+  xmlns:desktop="http://schemas.microsoft.com/appx/manifest/desktop/windows10"
+  xmlns:printsupport="http://schemas.microsoft.com/appx/manifest/printsupport/windows10"
+  xmlns:printsupport2="http://schemas.microsoft.com/appx/manifest/printsupport/windows10/2"
+  xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
+  IgnorableNamespaces="uap uap10 uap3 desktop printsupport printsupport2 rescap">
+
+  <Identity Name="Print2Pic" Publisher="CN=Print2PicDev" Version="1.1.0.0" />
+
+  <Properties>
+    <DisplayName>Print2Pic</DisplayName>
+    <PublisherDisplayName>Print2Pic</PublisherDisplayName>
+    <Logo>Assets\Logo\StoreLogo.png</Logo>
+  </Properties>
+
+  <Dependencies>
+    <TargetDeviceFamily Name="Windows.Universal" MinVersion="10.0.26100.0" MaxVersionTested="10.0.26100.0" />
+    <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.26100.0" MaxVersionTested="10.0.26100.0" />
+  </Dependencies>
+
+  <Resources>
+    <Resource Language="en-US" />
+    <Resource Language="zh-CN" />
+  </Resources>
+
+  <Applications>
+    <Application Id="Print2PicApp" Executable="Print2Pic.Main\Print2Pic.Main.exe" EntryPoint="Windows.FullTrustApplication" uap10:SupportsMultipleInstances="true">
+      <uap:VisualElements
+        DisplayName="Print2Pic"
+        Description="Virtual printer that saves print output as PNG/JPEG/TIFF images"
+        BackgroundColor="transparent"
+        Square150x150Logo="Assets\Logo\Square150x150Logo.png"
+        Square44x44Logo="Assets\Logo\Square44x44Logo.png" />
+
+      <!-- Launching the entry (toast click / Start menu / print2pic.exe alias)
+           opens the printer settings; the selftest argument runs the
+           in-package self-diagnostic. -->
+      <Extensions>
+        <!-- Required by the print system for every PSA v4 virtual printer. -->
+        <printsupport:Extension EntryPoint="Print2Pic.Tasks.PrintSupportExtensionTask" Category="windows.printSupportExtension" />
+
+        <!-- Installs the "Print2Pic" file printer queue. OutputFileTypes makes
+             Windows show the native "Save Print Output As" dialog on print. -->
+        <printsupport2:Extension EntryPoint="Print2Pic.Tasks.VirtualPrinterWorkflowTask" Category="windows.printSupportVirtualPrinterWorkflow">
+          <printsupport2:PrintSupportVirtualPrinter
+            DisplayName="ms-resource:PrinterName"
+            PrinterUri="print2pic:imageprinter2"
+            PreferredInputFormat="application/oxps"
+            OutputFileTypes="png;jpg;tif"
+            PdcFile="Assets\Config\Print2Pic.pdc">
+            <printsupport2:SupportedFormats>
+              <printsupport2:SupportedFormat Type="application/oxps" />
+              <printsupport2:SupportedFormat Type="application/pdf" />
+            </printsupport2:SupportedFormats>
+          </printsupport2:PrintSupportVirtualPrinter>
+        </printsupport2:Extension>
+
+        <uap3:Extension Category="windows.appExecutionAlias" EntryPoint="Windows.FullTrustApplication">
+          <uap3:AppExecutionAlias>
+            <desktop:ExecutionAlias Alias="print2pic.exe" />
+          </uap3:AppExecutionAlias>
+        </uap3:Extension>
+      </Extensions>
+    </Application>
+  </Applications>
+
+  <Capabilities>
+    <rescap:Capability Name="runFullTrust" />
+  </Capabilities>
+
+  <!-- C#/WinRT component hosting: the print system activates both task classes
+       via WinRT.Host.dll (CsWinRT shim), which bootstraps .NET and runs the
+       Print2Pic.Tasks implementation. -->
+  <Extensions>
+    <Extension Category="windows.activatableClass.inProcessServer">
+      <InProcessServer>
+        <Path>Print2Pic.Main\WinRT.Host.dll</Path>
+        <ActivatableClass ActivatableClassId="Print2Pic.Tasks.VirtualPrinterWorkflowTask" ThreadingModel="both" />
+        <ActivatableClass ActivatableClassId="Print2Pic.Tasks.PrintSupportExtensionTask" ThreadingModel="both" />
+      </InProcessServer>
+    </Extension>
+  </Extensions>
+</Package>

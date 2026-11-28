@@ -1,0 +1,19 @@
+bin/
+obj/
+build/
+*.user
+*.pfx
+*.cer
+.vs/
+
+# workspace/session internals (not part of the project)
+LOOP-TASK.md
+TASKS.md
+.zcode/
+
+# local diagnostics and logs
+*.log
+
+# IDE / OS
+.vscode/
+Thumbs.db

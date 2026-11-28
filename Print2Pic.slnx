@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Print2Pic.ApiProbe/Print2Pic.ApiProbe.csproj" />
+    <Project Path="src/Print2Pic.Core/Print2Pic.Core.csproj" />
+    <Project Path="src/Print2Pic.Main/Print2Pic.Main.csproj" />
+    <Project Path="src/Print2Pic.Tasks/Print2Pic.Tasks.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Print2Pic.Core.Tests/Print2Pic.Core.Tests.csproj" />
+  </Folder>
+</Solution>

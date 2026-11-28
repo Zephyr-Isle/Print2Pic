@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <!-- WinExe: toast clicks / Start-menu launches must not flash a console window. -->
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.26100.0</TargetFramework>
+    <TargetPlatformMinVersion>10.0.26100.0</TargetPlatformMinVersion>
+    <TargetPlatformVersion>10.0.26100.0</TargetPlatformVersion>
+    <AssemblyName>Print2Pic.Main</AssemblyName>
+    <RootNamespace>Print2Pic.Main</RootNamespace>
+    <SelfContained>false</SelfContained>
+    <PublishSelfContained>false</PublishSelfContained>
+    <GenerateProgramFile>false</GenerateProgramFile>
+    <Description>Package entry app: opens the printer settings when launched (e.g. from a completion toast).</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Print2Pic.Tasks\Print2Pic.Tasks.csproj" />
+  </ItemGroup>
+</Project>

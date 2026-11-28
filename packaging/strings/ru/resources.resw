@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="PrinterName">
+    <value>Print2Pic (принтер изображений)</value>
+  </data>
+
+  <data name="PrinterName">
+    <value>Print2Pic (принтер изображений)</value>
+  </data>
+  <data name="ToastCompletedBody">
+    <value>Сохранено изображений: {0} (папка {1})</value>
+  </data>
+  <data name="ToastFailedBody">
+    <value>Не удалось сохранить печать как изображения: {0}</value>
+  </data>
+</root>
+

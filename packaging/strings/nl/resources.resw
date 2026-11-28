@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="PrinterName">
+    <value>Print2Pic (afbeeldingenprinter)</value>
+  </data>
+
+  <data name="PrinterName">
+    <value>Print2Pic (afbeeldingenprinter)</value>
+  </data>
+  <data name="ToastCompletedBody">
+    <value>{0} afbeelding(en) opgeslagen in {1}</value>
+  </data>
+  <data name="ToastFailedBody">
+    <value>Opslaan als afbeeldingen mislukt: {0}</value>
+  </data>
+</root>
+

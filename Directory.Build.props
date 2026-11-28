@@ -1,0 +1,10 @@
+<Project>
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <SatelliteResourceLanguages>_</SatelliteResourceLanguages>
+    <Version>1.1.0</Version>
+    <Authors>Print2Pic</Authors>
+  </PropertyGroup>
+</Project>

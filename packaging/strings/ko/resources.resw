@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="PrinterName">
+    <value>Print2Pic 이미지 프린터</value>
+  </data>
+
+  <data name="PrinterName">
+    <value>Print2Pic 이미지 프린터</value>
+  </data>
+  <data name="ToastCompletedBody">
+    <value>이미지 {0}장을 저장했습니다: {1}</value>
+  </data>
+  <data name="ToastFailedBody">
+    <value>이미지 저장에 실패했습니다: {0}</value>
+  </data>
+</root>
+

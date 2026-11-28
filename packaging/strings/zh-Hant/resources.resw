@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="PrinterName">
+    <value>Print2Pic 圖片印表機</value>
+  </data>
+
+  <data name="PrinterName">
+    <value>Print2Pic 圖片印表機</value>
+  </data>
+  <data name="ToastCompletedBody">
+    <value>已儲存 {0} 張圖片到 {1}</value>
+  </data>
+  <data name="ToastFailedBody">
+    <value>列印儲存為圖片失敗：{0}</value>
+  </data>
+</root>
+

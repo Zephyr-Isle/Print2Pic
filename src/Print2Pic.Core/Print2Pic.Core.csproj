@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Description>Print2Pic pure logic: output format resolution, page file naming, pixel grayscale conversion.</Description>
+  </PropertyGroup>
+</Project>

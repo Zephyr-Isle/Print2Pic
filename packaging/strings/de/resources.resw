@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="PrinterName">
+    <value>Print2Pic-Bilddrucker</value>
+  </data>
+
+  <data name="PrinterName">
+    <value>Print2Pic-Bilddrucker</value>
+  </data>
+  <data name="ToastCompletedBody">
+    <value>{0} Bild(er) in „{1}" gespeichert</value>
+  </data>
+  <data name="ToastFailedBody">
+    <value>Speichern als Bild fehlgeschlagen: {0}</value>
+  </data>
+</root>
+

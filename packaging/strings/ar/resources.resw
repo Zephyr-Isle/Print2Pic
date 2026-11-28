@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="PrinterName">
+    <value>Print2Pic (طابعة الصور)</value>
+  </data>
+
+  <data name="PrinterName">
+    <value>Print2Pic (طابعة الصور)</value>
+  </data>
+  <data name="ToastCompletedBody">
+    <value>تم حفظ {0} من الصور في {1}</value>
+  </data>
+  <data name="ToastFailedBody">
+    <value>فشل حفظ الطباعة كصور: {0}</value>
+  </data>
+</root>
+

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="PrinterName">
+    <value>Print2Pic (drukarka obrazów)</value>
+  </data>
+
+  <data name="PrinterName">
+    <value>Print2Pic (drukarka obrazów)</value>
+  </data>
+  <data name="ToastCompletedBody">
+    <value>Zapisano obrazów: {0} w folderze {1}</value>
+  </data>
+  <data name="ToastFailedBody">
+    <value>Zapisywanie wydruku jako obrazów nie powiodło się: {0}</value>
+  </data>
+</root>
+

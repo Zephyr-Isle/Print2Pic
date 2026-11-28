@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="PrinterName">
+    <value>Print2Pic (tiskárna obrázků)</value>
+  </data>
+
+  <data name="PrinterName">
+    <value>Print2Pic (tiskárna obrázků)</value>
+  </data>
+  <data name="ToastCompletedBody">
+    <value>Uloženo obrázků: {0} do složky {1}</value>
+  </data>
+  <data name="ToastFailedBody">
+    <value>Uložení tisku jako obrázky se nezdařilo: {0}</value>
+  </data>
+</root>
+

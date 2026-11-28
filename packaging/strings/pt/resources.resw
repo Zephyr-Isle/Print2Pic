@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="PrinterName">
+    <value>Print2Pic (impressora de imagens)</value>
+  </data>
+
+  <data name="PrinterName">
+    <value>Print2Pic (impressora de imagens)</value>
+  </data>
+  <data name="ToastCompletedBody">
+    <value>{0} imagem(ns) salva(s) em {1}</value>
+  </data>
+  <data name="ToastFailedBody">
+    <value>Falha ao salvar como imagens: {0}</value>
+  </data>
+</root>
+
